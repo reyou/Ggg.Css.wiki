@@ -1,0 +1,11 @@
+The box model refers to the composition of elements on a page. When you specify the
+height or width of an element, you’re setting the content size—any padding, border, and
+margin will be added to that.
+
+![](https://i.imgur.com/pBRSphO.png)
+
+Applying **box-sizing: border-box** to an element changes the box model to a more pre-
+dictable behavior. Setting height or width will control the size of the entire element,
+including its padding and border.
+
+![](https://i.imgur.com/84911dg.png)
