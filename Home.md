@@ -9,3 +9,7 @@ dictable behavior. Setting height or width will control the size of the entire e
 including its padding and border.
 
 ![](https://i.imgur.com/84911dg.png)
+
+Just because a feature is not supported in a particular browser doesn’t mean you
+can’t use it. You can often provide **fallback** behavior for the older browsers as an
+acceptable compromise.
