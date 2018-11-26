@@ -13,3 +13,8 @@ including its padding and border.
 Just because a feature is not supported in a particular browser doesn’t mean you
 can’t use it. You can often provide **fallback** behavior for the older browsers as an
 acceptable compromise.
+
+The rules of the cascade are considered in this order. Figure 1.3 shows how they’re
+applied at a higher level.
+
+![](https://i.imgur.com/9w1u9om.png)
