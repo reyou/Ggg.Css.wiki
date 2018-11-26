@@ -18,3 +18,8 @@ The rules of the cascade are considered in this order. Figure 1.3 shows how they
 applied at a higher level.
 
 ![](https://i.imgur.com/9w1u9om.png)
+
+**Pseudo-class selectors** (for example, :hover ) and **attribute selectors**
+(for example, [type="input"] ) each have the same specificity as a class selec-
+tor. The universal selector ( * ) and combinators ( > , + , ~ ) have no effect on
+specificity.
